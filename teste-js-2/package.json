@@ -1,0 +1,12 @@
+{
+  "name": "teste-js-2",
+  "version": "0.0.1",
+  "description": "Iniciando projeto com NodeJS",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js" 
+  },
+  "author": "Renata Castellan",
+  "license": "MIT"
+}
